@@ -4,7 +4,7 @@
 
 ### NOTAS
 
-1 -> No se explica de nuevo lo que ya se haya hecho en la anterior práctica. Considero que no es necesario teniendo en cuenta que es una continuacíon de esta, de este modo también se centrará toda la atención en los puntos importantes y concepto nuevos.
+1 -> No se explica de nuevo lo que ya se haya hecho en la anterior práctica o puntos previamente explicados. Considero que no es necesario teniendo en cuenta que es una continuacíon de esta, de este modo también se centrará toda la atención en los puntos importantes y concepto nuevos.
 
 ### PASOS PREVIOS:
 
