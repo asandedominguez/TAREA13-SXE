@@ -14,7 +14,7 @@ Antes de comenzar a explicar cada ejercicio punto por punto, en este apartado se
 
 2 -> Todas las operaciones se hicieron con privilegios de administrador (ya que explicó en la anterior tarea como acceder a este modo).
 
-![1](/CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2008-42-32.png)
+![1](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2008-42-32.png)
 
 ### EJERCICIO 1. ESTRUCTURA Y EXISTENCIAS. capturas de la lista de almacenes, de la configuración de Tienda Vigo, de la ficha de un portátil con el rastreo por números de serie y del ajuste de inventario aplicado
 
@@ -208,6 +208,8 @@ Se accedió a la entrega pendiente
 
 ![Captura desde 2026-12-02 10-18-45.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-18-45.png)
 
+Se valida con su número de serie correspondiente y se vuelve a hacer el mismo proceso
+
 ![Captura desde 2026-12-02 10-19-11.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-19-11.png)
 
 ![Captura desde 2026-12-02 10-19-47.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-19-47.png)
@@ -222,15 +224,23 @@ Se accedió a la entrega pendiente
 
 ![Captura desde 2026-12-02 10-23-25.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-23-25.png)
 
+Se ve que el pedido ya esta competamente confirmado
+
 ![Captura desde 2026-12-02 10-24-22.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-24-22.png)
 
+Para la última operación se accedio a "Inventario -> Productos -> Lotes" -> "HW001-003" -> "Trazabilidad"
+
 ![Captura desde 2026-12-02 10-26-37.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-26-37.png)
+
+Y se mostrará el informe correspondiente.
 
 ![Captura desde 2026-12-02 10-27-09.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-27-09.png)
 
 ![Captura desde 2026-12-02 10-54-16.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-54-16.png)
 
 ### EJERCICIO 5. TRASLADOS. capturas de los dos traslados internos hechos (el de 5 unidades, con el mensaje de la entrega parcial en el historial, y el de 3) y del informe de existencias agrupado por ubicación
+
+**pasos previos:**
 
 ![Captura desde 2026-12-02 11-04-20.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2011-04-20.png)
 
@@ -240,27 +250,43 @@ Se accedió a la entrega pendiente
 
 ![Captura desde 2026-12-02 11-53-36.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2011-53-36.png)
 
+**traslados internos hechos:**
+
 ![Captura desde 2026-12-02 11-53-51.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2011-53-51.png)
+
+**pasos previos del siguiente punto:**
 
 ![Captura desde 2026-12-02 11-54-44.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2011-54-44.png)
 
 ![Captura desde 2026-12-02 11-55-21.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2011-55-21.png)
 
+**Traslado de 3 unidades:**
+
 ![Captura desde 2026-12-02 11-55-49.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2011-55-49.png)
 
 ![Captura desde 2026-12-02 11-56-03.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2011-56-03.png)
+
+**Informe de existencias:**
 
 ![Captura desde 2026-12-02 12-00-57.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-00-57.png)
 
 ### EJERCICIO 6. VARIANTES. capturas del atributo, de la pestaña de atributos del producto, de la lista de variantes y del presupuesto con las dos líneas y sus precios.
 
+**Atributo:**
+
 ![Captura desde 2026-12-02 12-08-38.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-08-38.png)
+ 
+**Creación del producto**
 
 ![Captura desde 2026-12-02 12-11-33.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-11-33.png)
 
 ![Captura desde 2026-12-02 12-11-48.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-11-48.png)
 
+**Atributos del producto:**
+
 ![Captura desde 2026-12-02 12-15-38.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-15-38.png)
+
+**Configuración de variantes**
 
 ![Captura desde 2026-12-02 12-16-25.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-16-25.png)
 
@@ -274,15 +300,40 @@ Se accedió a la entrega pendiente
 
 ![Captura desde 2026-12-02 12-20-11.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-20-11.png)
 
+**lista de variantes:**
+
 ![Captura desde 2026-12-02 12-20-52.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-20-52.png)
+
+**Presupuestos con las dos líneas y sus precios:**
 
 ![Captura desde 2026-12-02 12-24-00.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2012-24-00.png)
 
 ### EJERCICIO 7. Copia final: nombre del fichero entregado y fecha en que se hizo
 
+Repositorio en GitHub -> Tarea13-SXE
+
+Nombre de la base de datos -> base de datos - Tarea13SXE - Adrián Sande Domínguez 
+
+FECHA DE LOS 2: 02/12/2026
+
 ### EJERCICIO 8: Incidencias: tabla con fecha, síntoma, causa y solución de cada problema encontrado.
+
+| Fecha | Síntoma                                                                                                      | Causa                                                                                                                                               | Solución                                                                                                               |
+| :--- |:-------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------|
+| 02/12/2026 | Las variantes 14 y 15 aparecían sin referencia interna y con coste 0€                                        | Odoo no rellenó automáticamente estos cambios en cada variante                                                                                      | Entré en Variantes de producto y añadí manualmente la referencia y el coste 14,50€ en cada una                         |
+| 02/12/2026 | En el informe de existencias de HW-004 no salían separadas las ubicaciones                                   | Faltaba activar el agrupamiento correcto por ubicación en la barra de búsqueda, ya que hay otros tipos de ubicación y estaba poniendo el que no era | Pulsé en Agrupar por → Ubicación para ver el stock dividido entre almacén central y tienda                             |
+| 02/12/2026 | Al crear la factura de alquiler aparecía el importe total pero faltaba el número de referencia de la factura | Odoo no rellenó automáticamente el número de documento al crear el borrador.                                                                        | Introduje manualmente la referencia de la factura antes de confirmarla y registrar el pago.                            |
 
 ### DECLARACIÓN DE USO DE IA:
 
-### ERRORES
+Durante toda esta práctica me he ido apoyando constantemente en ella para comprender correctamente el funcionamiento de cada apartado y aclarar mis dudas sobre a que partes de los módulos debía acceder. He utilizado el asistente "Gemini".
 
+1 -> Correcciones ortográficas y de expresión.
+
+2 -> Resolver los errores mostrados en la tabla de incidencias.
+
+3 -> Lo utilicé (acorde a lo primero) para aclararme de a que ubicación debía acceder en los módulos (PROMPT): "Tengo que hacer esta operación ... he accedido a este módulo ... . Me encuentro en este apartado ... A qué opción tengo que clicar para hacer esta operación ..." (esto sobre todo lo hice porque algunos puntos de la guía propuesta no aparecen con los nombres tal cual en mi servicio de Odoo, por tanto me fue muy útil para no perder el tiempo buscando el nombre equivalente)
+
+### ACLRACIÓN:
+
+La redacción de algunos puntos es diferente ya que e hido justo de tiempo y no me a dado tiempo a explicar todo como me gustaría (se nota que apartir del 2 todo está mas resumido)
