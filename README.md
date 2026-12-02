@@ -116,43 +116,83 @@ Por último se muestran las facturas de clientes y proveedores pagadas (las que 
 
 ### EJERCICIO 3. COMPRA. capturas del pedido de compra antes y después de facturar, donde se vean las columnas Recibido y Facturado y los botones inteligentes de la parte superior; de la recepción validada con los tres números de serie; y de la factura del proveedor con su referencia y su estado del pago.
 
+Para realizar este ejercicio se accedió a la siguiente ubicación "Compras" -> Pedidos" -> "Nuevo".
+
+Se creó un nuevo presupuesto para que distribución atlántica compre 3 unidades de un producto a Infodistribución Galicia. Para ello se completó este con la información que se ve en la siguiente imagen:
+
 ![Captura desde 2026-12-02 09-48-07.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-48-07.png)
+
+Una vez hecho esto se le dió a confirmar. Salió una plantilla de email que se mandaría con el presupuesto. Se descartó ya que no es necesarió.
 
 ![Captura desde 2026-12-02 09-48-58.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-48-58.png)
 
+El presupuesto ya pasó a ser un pedido de compra
+
 ![Captura desde 2026-12-02 09-49-32.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-49-32.png)
+
+Se ve como esta operación fue exitosa:
 
 ![Captura desde 2026-12-02 09-49-53.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-49-53.png)
 
+Para continuar se entró de nuevo en el, y se le dió a recibir, abriendo así el albarán del pedido, el cual se rellenó con la información que se ve en la imagen, añadiendo el producto requirido 3 veces (es decir, 3 unidades de este). 
+
 ![Captura desde 2026-12-02 09-53-25.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-53-25.png)
+
+Se le dió a validar y ya pasa a estado hecho.
 
 ![Captura desde 2026-12-02 09-53-50.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-53-50.png)
 
+En este punto se accedió a la factura del proveedor, donde se le añadió la información que ve en la imagen
+
 ![Captura desde 2026-12-02 10-00-23.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-00-23.png)
+
+Por último se pagó.
 
 ![Captura desde 2026-12-02 10-00-45.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-00-45.png)
 
 ### EJERCICIO 4. VENTA Y RASTREABILIDAD. capturas de la lista de pedidos de venta con las columnas Estado de la entrega y Estado de la factura; del pedido con sus dos entregas,del albarán WH/OUT/00001 hecho con el mensaje de la entrega parcial en el historial, de las facturas F2026-0107 y F2026-0108 y de la trazabilidad de HW001-0001 y HW001-0003. Añade una captura de Inventario → Informes → Stock filtrada por HW-001 y agrupada por número de serie, donde se vean los que quedan en el almacén.
 
+para este ejercicio se accedió a la siguiente ubicación: "Ventas" -> "Pedidos" -> "Presupuestos" -> "Nuevo"
+
+Se completó el presupuesto de distribución atlantica con la información que se ve en la imagen:
+
 ![Captura desde 2026-12-02 10-06-04.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-06-04.png)
+
+Se realizó el mismo proceso que en el ejercicio anterior.
 
 ![Captura desde 2026-12-02 10-07-02.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-07-02.png)
 
+Y las columnas entregado y facturado tienen el valor 0.
+
 ![Captura desde 2026-12-02 10-07-23.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-07-23.png)
+
+Ya se tiene el albarán.
 
 ![Captura desde 2026-12-02 10-09-24.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-09-24.png)
 
+En operaciones detalladas ("numero de serie" -> "detalles") se dejaron los 2 productos correspondientes.
+
 ![Captura desde 2026-12-02 10-10-31.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-10-31.png)
 
+La cantidad ya bajó.
+
 ![Captura desde 2026-12-02 10-10-51.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-10-51.png)
+
+Se valida el albarán
 
 ![Captura desde 2026-12-02 10-11-35.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-11-35.png)
 
 ![Captura desde 2026-12-02 10-11-49.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-11-49.png)
 
+Pasó a estado hecho
+
 ![Captura desde 2026-12-02 10-12-12.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-12-12.png)
 
+Y a estado pedido de venta
+
 ![Captura desde 2026-12-02 10-13-58.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-13-58.png)
+
+Se creó la factura igual que las anteriormente vistas.
 
 ![Captura desde 2026-12-02 10-14-40.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-14-40.png)
 
@@ -160,7 +200,11 @@ Por último se muestran las facturas de clientes y proveedores pagadas (las que 
 
 ![Captura desde 2026-12-02 10-15-57.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-15-57.png)
 
+Y por último se pagó
+
 ![Captura desde 2026-12-02 10-16-42.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-16-42.png)
+
+Se accedió a la entrega pendiente
 
 ![Captura desde 2026-12-02 10-18-45.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-18-45.png)
 
