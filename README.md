@@ -94,7 +94,7 @@ Se entró en una factura y se le dió a pagar. Para este primer ejemplo se usó 
 
 ![Captura desde 2026-12-02 09-38-20.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-38-20.png)
 
-Donde se mostrarán diferentes datos, como el diario, la fecha de pago o el **importe**, como se 150€ estos se pusieron en ese mismo apartado.
+Donde se mostrarán diferentes datos, como el diario, la fecha de pago o el **importe**, como se ve es de 150€
 
 Se le da a pagar y ya se ve como un pago parcial:
 
@@ -118,7 +118,7 @@ Por último se muestran las facturas de clientes y proveedores pagadas (las que 
 
 Para realizar este ejercicio se accedió a la siguiente ubicación "Compras" -> Pedidos" -> "Nuevo".
 
-Se creó un nuevo presupuesto para que distribución atlántica compre 3 unidades de un producto a Infodistribución Galicia. Para ello se completó este con la información que se ve en la siguiente imagen:
+Se creó un nuevo presupuesto para que ParguelaPlus compre 3 unidades de un producto a Infodistribución Galicia. Para ello se completó este con la información que se ve en la siguiente imagen:
 
 ![Captura desde 2026-12-02 09-48-07.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-48-07.png)
 
@@ -126,7 +126,7 @@ Una vez hecho esto se le dió a confirmar. Salió una plantilla de email que se 
 
 ![Captura desde 2026-12-02 09-48-58.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-48-58.png)
 
-El presupuesto ya pasó a ser un pedido de compra
+El presupuesto ya pasó a ser un pedido de compra.
 
 ![Captura desde 2026-12-02 09-49-32.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2009-49-32.png)
 
@@ -166,11 +166,11 @@ Se realizó el mismo proceso que en el ejercicio anterior.
 
 ![Captura desde 2026-12-02 10-07-02.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-07-02.png)
 
-Y las columnas entregado y facturado tienen el valor 0.
+Y las columnas entregado y facturado tienen el valor 0 ya que ya se confirmó el presupuesto.
 
 ![Captura desde 2026-12-02 10-07-23.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-07-23.png)
 
-Ya se tiene el albarán.
+Ya se obtuvo el albarán.
 
 ![Captura desde 2026-12-02 10-09-24.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-09-24.png)
 
@@ -242,7 +242,7 @@ Y se mostrará el informe correspondiente.
 
 ![Captura desde 2026-12-02 10-54-16.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-54-16.png)
 
-**Filtro aplicado**
+**Filtro aplicado al producto**
 
 ![3.png](CAPTURAS-SXE-TAREA13/3.png)
 
@@ -329,7 +329,7 @@ FECHA DE LOS 2: 02/12/2026
 | Fecha | Síntoma                                                                                                      | Causa                                                                                                                                               | Solución                                                                                                               |
 | :--- |:-------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------|
 | 02/12/2026 | Las variantes 14 y 15 aparecían sin referencia interna y con coste 0€                                        | Odoo no rellenó automáticamente estos cambios en cada variante                                                                                      | Entré en Variantes de producto y añadí manualmente la referencia y el coste 14,50€ en cada una                         |
-| 02/12/2026 | En el informe de existencias de HW-004 no salían separadas las ubicaciones                                   | Faltaba activar el agrupamiento correcto por ubicación en la barra de búsqueda, ya que hay otros tipos de ubicación y estaba poniendo el que no era | Pulsé en Agrupar por → Ubicación para ver el stock dividido entre almacén central y tienda                             |
+| 02/12/2026 | En el informe de existencias de HW-004 no salían separadas las ubicaciones                                   | Faltaba activar el agrupamiento correcto por ubicación en la barra de búsqueda, ya que hay otros tipos de ubicación y estaba poniendo el que no era | Pulsé en Agrupar por -> Ubicación para ver el stock dividido entre almacén central y tienda                             |
 | 02/12/2026 | Al crear la factura de alquiler aparecía el importe total pero faltaba el número de referencia de la factura | Odoo no rellenó automáticamente el número de documento al crear el borrador.                                                                        | Introduje manualmente la referencia de la factura antes de confirmarla y registrar el pago.                            |
 
 ### DECLARACIÓN DE USO DE IA:
