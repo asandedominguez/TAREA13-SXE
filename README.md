@@ -150,6 +150,10 @@ Por último se pagó.
 
 ![Captura desde 2026-12-02 10-00-45.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-00-45.png)
 
+**Pedido de compra después de facturar con las columnas correspondientes y botones inteligentes**
+
+![Captura desde 2026-12-02 10-03-00.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-03-00.png)
+
 ### EJERCICIO 4. VENTA Y RASTREABILIDAD. capturas de la lista de pedidos de venta con las columnas Estado de la entrega y Estado de la factura; del pedido con sus dos entregas,del albarán WH/OUT/00001 hecho con el mensaje de la entrega parcial en el historial, de las facturas F2026-0107 y F2026-0108 y de la trazabilidad de HW001-0001 y HW001-0003. Añade una captura de Inventario → Informes → Stock filtrada por HW-001 y agrupada por número de serie, donde se vean los que quedan en el almacén.
 
 para este ejercicio se accedió a la siguiente ubicación: "Ventas" -> "Pedidos" -> "Presupuestos" -> "Nuevo"
@@ -237,6 +241,10 @@ Y se mostrará el informe correspondiente.
 ![Captura desde 2026-12-02 10-27-09.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-27-09.png)
 
 ![Captura desde 2026-12-02 10-54-16.png](CAPTURAS-SXE-TAREA13/Captura%20desde%202026-12-02%2010-54-16.png)
+
+**Filtro aplicado**
+
+![3.png](CAPTURAS-SXE-TAREA13/3.png)
 
 ### EJERCICIO 5. TRASLADOS. capturas de los dos traslados internos hechos (el de 5 unidades, con el mensaje de la entrega parcial en el historial, y el de 3) y del informe de existencias agrupado por ubicación
 
@@ -334,6 +342,5 @@ Durante toda esta práctica me he ido apoyando constantemente en ella para compr
 
 3 -> Lo utilicé (acorde a lo primero) para aclararme de a que ubicación debía acceder en los módulos (PROMPT): "Tengo que hacer esta operación ... he accedido a este módulo ... . Me encuentro en este apartado ... A qué opción tengo que clicar para hacer esta operación ..." (esto sobre todo lo hice porque algunos puntos de la guía propuesta no aparecen con los nombres tal cual en mi servicio de Odoo, por tanto me fue muy útil para no perder el tiempo buscando el nombre equivalente)
 
-### ACLRACIÓN:
+4 -> Comprobar que no me faltaba ningún apartado en los ejercicios
 
-La redacción de algunos puntos es diferente ya que e hido justo de tiempo y no me a dado tiempo a explicar todo como me gustaría (se nota que apartir del 2 todo está mas resumido)
